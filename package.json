@@ -1,0 +1,24 @@
+{
+  "name": "playwright-web-ui-rozetka",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright + JavaScript Web UI framework for rozetka.com.ua (ported from Cypress project).",
+  "type": "module",
+  "scripts": {
+    "install:pw": "npx playwright install --with-deps",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen $WEB_BASE_URL",
+    "fmt": "prettier -w ."
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "dotenv": "^16.4.5",
+    "prettier": "^3.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
